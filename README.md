@@ -3,3 +3,11 @@
 Coming soon...
 
 ![Preview](Preview.png)
+
+## Buy me a coffee
+
+If you like the project, I'd be happy about a coffee or two:
+
+**[☕ ko-fi.com/ulfenknulfen](https://ko-fi.com/ulfenknulfen)**
+
+It goes into parts, boards and test hardware. It is voluntary and does not buy features or support.
